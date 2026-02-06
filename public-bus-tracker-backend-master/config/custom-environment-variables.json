@@ -1,0 +1,12 @@
+{
+  "PORT": "PORT",
+  "Mongodb": {
+    "Username": "MONGO_USER",
+    "Password": "MONGO_PASSWORD",
+    "DBName": "MONGO_DB_NAME"
+  },
+  "PLACES_API_KEY": "PLACES_API_KEY",
+  "JWT_EXPIRE_TIME": "JWT_EXPIRE_TIME",
+  "JWT_KEY": "JWT_KEY",
+  "JWT_REFRESH_EXPIRE_TIME": "JWT_REFRESH_EXPIRE_TIME"
+}

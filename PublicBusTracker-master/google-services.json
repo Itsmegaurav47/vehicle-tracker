@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "850269028594",
+    "project_id": "publicbustracker-284007",
+    "storage_bucket": "publicbustracker-284007.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850269028594:android:d34f46579cd35f4986906b",
+        "android_client_info": {
+          "package_name": "com.kritan9.pbt"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "850269028594-kbu3qu8dvfg7ejb1cgrv49famtbousl4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2_w6w76e7X9yczCE8UhwDRvZjTRoO6Us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "850269028594-kbu3qu8dvfg7ejb1cgrv49famtbousl4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
