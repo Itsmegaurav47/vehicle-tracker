@@ -2,21 +2,7 @@
 
 A comprehensive real-time public transportation tracking system with admin dashboard, REST API, and mobile application. Track buses in real-time, manage routes, stops, and service providers all in one platform.
 
-## 📋 Table of Contents
 
-- [Project Overview](#project-overview)
-- [Architecture](#architecture)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-- [Configuration](#configuration)
-- [Running the Application](#running-the-application)
-- [API Documentation](#api-documentation)
-- [Features](#features)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## 🎯 Project Overview
 
@@ -363,9 +349,7 @@ For detailed endpoint specifications, refer to the backend README.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
 
-This project is licensed under the ISC License - see the LICENSE file for details.
 
 ## 📞 Support
 
